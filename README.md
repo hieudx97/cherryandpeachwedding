@@ -24,4 +24,4 @@ Trong `index.html`:
 - Google Form: dán link nhúng vào `data-form` của `#form-mount`.
 - Mã QR: lưu file `assets/qr.png`. Sửa ngân hàng, số tài khoản và chủ tài khoản trong mục **Chúc mừng hạnh phúc**.
 
-Đồng hồ đếm ngược lấy mốc 10:00 ngày 03/01/2027 (giờ Việt Nam), trong `js/main.js`.
+Đồng hồ đếm ngược lấy mốc Lễ Vu Quy 08:00 ngày 03/01/2027 (giờ Việt Nam), trong `js/main.js`.

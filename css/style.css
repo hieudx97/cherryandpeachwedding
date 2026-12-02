@@ -268,17 +268,65 @@ h1 {
 }
 
 .timeline p:last-child,
-.venue > p {
+.venue > p,
+.family-address {
   margin: 0;
   color: var(--muted);
 }
 
+.lunar {
+  margin: 0 0 0.45rem;
+  color: var(--muted);
+  font-size: 0.88rem;
+  font-style: italic;
+}
+
+.families,
 .venues {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1.25rem;
   max-width: 68rem;
   margin: 0 auto;
+}
+
+.family {
+  padding: 1.4rem 1.5rem 1.35rem;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 1.2rem;
+}
+
+.family h3 {
+  margin: 0 0 1rem;
+  font-size: 2rem;
+}
+
+.family-list {
+  margin: 0 0 1.1rem;
+  display: grid;
+  gap: 0.7rem;
+}
+
+.family-list div {
+  display: grid;
+  grid-template-columns: 5.5rem 1fr;
+  gap: 0.6rem;
+  padding-bottom: 0.65rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.family-list div:last-child { border-bottom: 0; padding-bottom: 0; }
+
+.family-list dt {
+  color: var(--muted);
+  font-weight: 400;
+}
+
+.family-list dd {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 1.25rem;
 }
 
 .venue {
@@ -475,9 +523,11 @@ code {
 }
 
 @media (max-width: 800px) {
+  .families,
   .venues,
   .gift,
-  .bank div { grid-template-columns: 1fr; }
+  .bank div,
+  .family-list div { grid-template-columns: 1fr; }
 
   .mosaic {
     grid-template-columns: 1fr 1fr;

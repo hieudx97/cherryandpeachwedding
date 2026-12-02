@@ -1,4 +1,4 @@
-const ceremony = new Date("2027-01-03T10:00:00+07:00");
+const ceremony = new Date("2027-01-03T08:00:00+07:00");
 
 function pad(value) {
   return String(value).padStart(2, "0");
