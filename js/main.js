@@ -39,16 +39,6 @@ function mountForm() {
   mount.replaceChildren(frame);
 }
 
-function mountQr() {
-  const image = document.querySelector(".qr-image");
-  const card = image?.closest(".qr-card");
-  if (!image || !card) return;
-
-  image.addEventListener("load", () => {
-    if (image.naturalWidth > 0) card.classList.add("is-ready");
-  });
-}
-
 function watchHeader() {
   const header = document.querySelector(".site-header");
   if (!header) return;
@@ -61,5 +51,4 @@ function watchHeader() {
 renderCountdown();
 setInterval(renderCountdown, 1000);
 mountForm();
-mountQr();
 watchHeader();

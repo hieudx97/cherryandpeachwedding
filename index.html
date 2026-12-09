@@ -9,6 +9,7 @@
   <meta property="og:description" content="02–03 tháng 01 năm 2027. Kính mời người thân và bạn bè tới chung vui cùng chúng tôi.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="vi_VN">
+  <meta property="og:image" content="assets/hero.jpg">
   <meta name="theme-color" content="#6d303c">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -33,24 +34,27 @@
 
   <main id="noi-dung">
     <section class="hero" id="mo-dau">
-      <div class="hero-ornament" aria-hidden="true"></div>
-      <p class="eyebrow light">Trân trọng kính mời</p>
-      <h1>
-        <span class="name">Nguyễn Bích Ngọc</span>
-        <span class="amp" aria-hidden="true">&amp;</span>
-        <span class="name">Đào Xuân Hiếu</span>
-      </h1>
-      <p class="hero-date">Chủ Nhật, 03 tháng 01 năm 2027</p>
-      <p class="hero-sub">Lễ Vu Quy 08:00 tại nhà gái · Lễ Thành Hôn 11:00 tại nhà trai</p>
+      <img class="hero-photo" src="assets/hero.jpg" alt="Ảnh cưới Nguyễn Bích Ngọc và Đào Xuân Hiếu">
+      <div class="hero-veil" aria-hidden="true"></div>
+      <div class="hero-content">
+        <p class="eyebrow light">Trân trọng kính mời</p>
+        <h1>
+          <span class="name">Nguyễn Bích Ngọc</span>
+          <span class="amp" aria-hidden="true">&amp;</span>
+          <span class="name">Đào Xuân Hiếu</span>
+        </h1>
+        <p class="hero-date">Chủ Nhật, 03 tháng 01 năm 2027</p>
+        <p class="hero-sub">Lễ Vu Quy 08:00 tại nhà gái · Lễ Thành Hôn 11:00 tại nhà trai</p>
 
-      <div class="countdown" data-countdown aria-live="polite">
-        <div><strong data-days>--</strong><span>Ngày</span></div>
-        <div><strong data-hours>--</strong><span>Giờ</span></div>
-        <div><strong data-minutes>--</strong><span>Phút</span></div>
-        <div><strong data-seconds>--</strong><span>Giây</span></div>
+        <div class="countdown" data-countdown aria-live="polite">
+          <div><strong data-days>--</strong><span>Ngày</span></div>
+          <div><strong data-hours>--</strong><span>Giờ</span></div>
+          <div><strong data-minutes>--</strong><span>Phút</span></div>
+          <div><strong data-seconds>--</strong><span>Giây</span></div>
+        </div>
+
+        <a class="scroll-cue" href="#gia-dinh">Xem thông tin gia đình</a>
       </div>
-
-      <a class="scroll-cue" href="#gia-dinh">Xem thông tin gia đình</a>
     </section>
 
     <section class="section" id="gia-dinh">
@@ -219,28 +223,61 @@
       </div>
 
       <div class="gift">
-        <div class="qr-card">
-          <img class="qr-image" src="assets/qr.png" alt="Mã QR chúc mừng hạnh phúc">
-          <p class="qr-pending">Mã QR sẽ được đặt tại đây</p>
-        </div>
-        <dl class="bank">
-          <div>
-            <dt>Ngân hàng</dt>
-            <dd>Cập nhật sau</dd>
+        <article class="gift-card">
+          <p class="venue-kicker">Cô dâu</p>
+          <h3>Nguyễn Bích Ngọc</h3>
+          <div class="qr-card is-ready">
+            <img class="qr-image" src="assets/qr-bride.png" alt="Mã QR Vietcombank của Nguyễn Bích Ngọc">
           </div>
-          <div>
-            <dt>Số tài khoản</dt>
-            <dd>Cập nhật sau</dd>
+          <dl class="bank">
+            <div>
+              <dt>Ngân hàng</dt>
+              <dd>Vietcombank</dd>
+            </div>
+            <div>
+              <dt>Số tài khoản</dt>
+              <dd>1039457651</dd>
+            </div>
+            <div>
+              <dt>Chủ tài khoản</dt>
+              <dd>NGUYEN BICH NGOC</dd>
+            </div>
+            <div>
+              <dt>Chi nhánh</dt>
+              <dd>PGD Mỹ Đình</dd>
+            </div>
+            <div>
+              <dt>Nội dung</dt>
+              <dd>Mừng cưới + tên của quý khách</dd>
+            </div>
+          </dl>
+        </article>
+
+        <article class="gift-card">
+          <p class="venue-kicker">Chú rể</p>
+          <h3>Đào Xuân Hiếu</h3>
+          <div class="qr-card is-ready">
+            <img class="qr-image" src="assets/qr-groom.png" alt="Mã QR LPBank của Đào Xuân Hiếu">
           </div>
-          <div>
-            <dt>Chủ tài khoản</dt>
-            <dd>Cập nhật sau</dd>
-          </div>
-          <div>
-            <dt>Nội dung</dt>
-            <dd>Mừng cưới + tên của quý khách</dd>
-          </div>
-        </dl>
+          <dl class="bank">
+            <div>
+              <dt>Ngân hàng</dt>
+              <dd>LPBank</dd>
+            </div>
+            <div>
+              <dt>Số tài khoản</dt>
+              <dd>0704012948</dd>
+            </div>
+            <div>
+              <dt>Chủ tài khoản</dt>
+              <dd>DAO XUAN HIEU</dd>
+            </div>
+            <div>
+              <dt>Nội dung</dt>
+              <dd>Mừng cưới + tên của quý khách</dd>
+            </div>
+          </dl>
+        </article>
       </div>
     </section>
   </main>
