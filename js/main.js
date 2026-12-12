@@ -29,7 +29,7 @@ function renderCountdown() {
 function mountForm() {
   const mount = document.querySelector("#form-mount");
   const src = mount?.dataset.form?.trim();
-  if (!mount || !src) return;
+  if (!mount || !src || mount.dataset.mounted === "true") return;
 
   const frame = document.createElement("iframe");
   frame.src = src;
@@ -37,6 +37,7 @@ function mountForm() {
   frame.loading = "lazy";
   frame.referrerPolicy = "strict-origin-when-cross-origin";
   mount.replaceChildren(frame);
+  mount.dataset.mounted = "true";
 }
 
 function watchHeader() {
@@ -48,21 +49,22 @@ function watchHeader() {
   window.addEventListener("scroll", update, { passive: true });
 }
 
-function bindGiftReveal() {
-  const button = document.querySelector("#gift-reveal");
-  const panel = document.querySelector("#gift-panel");
+function bindReveal(buttonId, panelId, showLabel, hideLabel, onShow) {
+  const button = document.querySelector(buttonId);
+  const panel = document.querySelector(panelId);
   if (!button || !panel) return;
 
   button.addEventListener("click", () => {
     const expanded = button.getAttribute("aria-expanded") === "true";
     button.setAttribute("aria-expanded", String(!expanded));
-    button.textContent = expanded ? "Hiện thông tin mừng cưới" : "Ẩn thông tin mừng cưới";
+    button.textContent = expanded ? showLabel : hideLabel;
     panel.hidden = expanded;
+    if (!expanded && typeof onShow === "function") onShow();
   });
 }
 
 renderCountdown();
 setInterval(renderCountdown, 1000);
-mountForm();
 watchHeader();
-bindGiftReveal();
+bindReveal("#form-reveal", "#form-panel", "Hiện biểu mẫu xác nhận tham dự", "Ẩn biểu mẫu xác nhận tham dự", mountForm);
+bindReveal("#gift-reveal", "#gift-panel", "Hiện thông tin mừng cưới", "Ẩn thông tin mừng cưới");

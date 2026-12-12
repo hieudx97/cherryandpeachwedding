@@ -489,7 +489,8 @@ code {
   align-items: stretch;
 }
 
-.gift[hidden] { display: none !important; }
+.gift[hidden],
+#form-panel[hidden] { display: none !important; }
 
 .gift-card {
   padding: 1.35rem;

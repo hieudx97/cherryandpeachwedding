@@ -208,9 +208,17 @@
         <p>Sự hiện diện của quý khách là món quà lớn với chúng tôi. Xin cho chúng tôi biết quý khách có thể tới, và gửi một lời chúc nếu muốn.</p>
       </div>
 
-      <div class="form-mount" id="form-mount" data-form="https://docs.google.com/forms/d/e/1FAIpQLSdi2KwT1gx0bdX88vZCbe6lMG_C2TeSVqXEyEJ6OC3cyXlZFg/viewform?embedded=true">
-        <div class="form-placeholder">
-          <p>Đang tải biểu mẫu xác nhận tham dự…</p>
+      <div class="gift-reveal-wrap">
+        <button type="button" class="gift-reveal" id="form-reveal" aria-expanded="false" aria-controls="form-panel">
+          Hiện biểu mẫu xác nhận tham dự
+        </button>
+      </div>
+
+      <div id="form-panel" hidden>
+        <div class="form-mount" id="form-mount" data-form="https://docs.google.com/forms/d/e/1FAIpQLSdi2KwT1gx0bdX88vZCbe6lMG_C2TeSVqXEyEJ6OC3cyXlZFg/viewform?embedded=true">
+          <div class="form-placeholder">
+            <p>Đang tải biểu mẫu xác nhận tham dự…</p>
+          </div>
         </div>
       </div>
     </section>
