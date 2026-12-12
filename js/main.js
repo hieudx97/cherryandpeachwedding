@@ -48,7 +48,26 @@ function watchHeader() {
   window.addEventListener("scroll", update, { passive: true });
 }
 
+function bindAccountToggles() {
+  document.querySelectorAll(".account-toggle").forEach((button) => {
+    button.addEventListener("click", () => {
+      const account = button.dataset.account;
+      const expanded = button.getAttribute("aria-expanded") === "true";
+
+      if (expanded) {
+        button.setAttribute("aria-expanded", "false");
+        button.textContent = "Hiện số tài khoản";
+        return;
+      }
+
+      button.setAttribute("aria-expanded", "true");
+      button.textContent = account;
+    });
+  });
+}
+
 renderCountdown();
 setInterval(renderCountdown, 1000);
 mountForm();
 watchHeader();
+bindAccountToggles();
