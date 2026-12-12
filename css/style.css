@@ -452,6 +452,34 @@ code {
   font-size: 0.88em;
 }
 
+.gift-reveal-wrap {
+  display: flex;
+  justify-content: center;
+  margin: 0 auto 1.5rem;
+}
+
+.gift-reveal {
+  appearance: none;
+  border: 1px solid var(--line);
+  background: rgba(255, 252, 249, 0.95);
+  color: var(--cherry);
+  font: inherit;
+  font-weight: 500;
+  padding: 0.7rem 1.35rem;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.gift-reveal:hover,
+.gift-reveal:focus-visible {
+  border-color: rgba(122, 49, 64, 0.35);
+  background: #fff;
+}
+
+.gift-reveal[aria-expanded="true"] {
+  margin-bottom: 0.25rem;
+}
+
 .gift {
   max-width: 68rem;
   margin: 0 auto;
@@ -460,6 +488,8 @@ code {
   gap: 1.25rem;
   align-items: stretch;
 }
+
+.gift[hidden] { display: none !important; }
 
 .gift-card {
   padding: 1.35rem;
@@ -481,12 +511,15 @@ code {
   background: white;
   border: 1px solid var(--line);
   border-radius: 1.1rem;
+  aspect-ratio: 1;
 }
 
 .qr-image {
-  width: min(100%, 280px);
+  width: min(100%, 240px);
+  aspect-ratio: 1;
+  object-fit: contain;
   display: block;
-  border-radius: 0.6rem;
+  border-radius: 0.45rem;
 }
 
 .bank {
@@ -511,34 +544,6 @@ code {
 }
 
 .bank dd { margin: 0; word-break: break-word; }
-
-.account-toggle {
-  appearance: none;
-  border: 1px solid var(--line);
-  background: rgba(255, 252, 249, 0.95);
-  color: var(--cherry);
-  font: inherit;
-  font-size: 0.95rem;
-  font-weight: 500;
-  padding: 0.35rem 0.8rem;
-  border-radius: 999px;
-  cursor: pointer;
-}
-
-.account-toggle:hover,
-.account-toggle:focus-visible {
-  border-color: rgba(122, 49, 64, 0.35);
-  background: #fff;
-}
-
-.account-toggle[aria-expanded="true"] {
-  border-style: dashed;
-  color: var(--ink);
-  font-family: ui-monospace, Consolas, monospace;
-  font-weight: 600;
-  letter-spacing: 0.04em;
-  border-radius: 0.55rem;
-}
 
 .site-footer {
   padding: 3rem 1.5rem 3.5rem;

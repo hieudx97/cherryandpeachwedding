@@ -48,21 +48,16 @@ function watchHeader() {
   window.addEventListener("scroll", update, { passive: true });
 }
 
-function bindAccountToggles() {
-  document.querySelectorAll(".account-toggle").forEach((button) => {
-    button.addEventListener("click", () => {
-      const account = button.dataset.account;
-      const expanded = button.getAttribute("aria-expanded") === "true";
+function bindGiftReveal() {
+  const button = document.querySelector("#gift-reveal");
+  const panel = document.querySelector("#gift-panel");
+  if (!button || !panel) return;
 
-      if (expanded) {
-        button.setAttribute("aria-expanded", "false");
-        button.textContent = "Hiện số tài khoản";
-        return;
-      }
-
-      button.setAttribute("aria-expanded", "true");
-      button.textContent = account;
-    });
+  button.addEventListener("click", () => {
+    const expanded = button.getAttribute("aria-expanded") === "true";
+    button.setAttribute("aria-expanded", String(!expanded));
+    button.textContent = expanded ? "Hiện thông tin mừng cưới" : "Ẩn thông tin mừng cưới";
+    panel.hidden = expanded;
   });
 }
 
@@ -70,4 +65,4 @@ renderCountdown();
 setInterval(renderCountdown, 1000);
 mountForm();
 watchHeader();
-bindAccountToggles();
+bindGiftReveal();

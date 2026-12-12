@@ -219,10 +219,16 @@
       <div class="section-head">
         <p class="eyebrow">06</p>
         <h2>Chúc mừng hạnh phúc</h2>
-        <p>Nếu quý khách muốn gửi quà mừng, xin quét mã QR. Tình cảm của quý khách, dù gần hay xa, chúng tôi đều trân trọng.</p>
+        <p>Nếu quý khách muốn gửi quà mừng, xin mở thông tin bên dưới để quét mã QR. Tình cảm của quý khách, dù gần hay xa, chúng tôi đều trân trọng.</p>
       </div>
 
-      <div class="gift">
+      <div class="gift-reveal-wrap">
+        <button type="button" class="gift-reveal" id="gift-reveal" aria-expanded="false" aria-controls="gift-panel">
+          Hiện thông tin mừng cưới
+        </button>
+      </div>
+
+      <div class="gift" id="gift-panel" hidden>
         <article class="gift-card">
           <p class="venue-kicker">Cô dâu</p>
           <h3>Nguyễn Bích Ngọc</h3>
@@ -236,11 +242,7 @@
             </div>
             <div>
               <dt>Số tài khoản</dt>
-              <dd>
-                <button type="button" class="account-toggle" data-account="1039457651" aria-expanded="false">
-                  Hiện số tài khoản
-                </button>
-              </dd>
+              <dd>1039457651</dd>
             </div>
             <div>
               <dt>Chủ tài khoản</dt>
@@ -266,11 +268,7 @@
             </div>
             <div>
               <dt>Số tài khoản</dt>
-              <dd>
-                <button type="button" class="account-toggle" data-account="0704012948" aria-expanded="false">
-                  Hiện số tài khoản
-                </button>
-              </dd>
+              <dd>0704012948</dd>
             </div>
             <div>
               <dt>Chủ tài khoản</dt>
