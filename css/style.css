@@ -418,6 +418,14 @@ h1 {
   border-color: transparent;
 }
 
+.form-fallback {
+  max-width: 40rem;
+  margin: 0 auto 1.4rem;
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
 .form-mount {
   max-width: 46rem;
   margin: 0 auto;
